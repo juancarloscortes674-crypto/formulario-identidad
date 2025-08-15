@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Escala</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #A9A9A9;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #E0F7FA;
+        }
+        .question {
+            text-align: left;
+        }
+        .scale-header {
+            background-color: #F5F5F5;
+        }
+        .scale-center {
+            background-color: #B3E5FC;
+        }
+    </style>
+</head>
+<body>
+    <h2>
+        Con base en la siguiente escala, tomando como punto medio el 0, selecciona con una <span style="color:green; font-weight:bold;">X</span> hacia dónde te identificas más, considerando que 3 es el mayor puntaje
+    </h2>
+    <form>
+        <table>
+            <tr>
+                <th class="question" colspan="6"> </th>
+                <th colspan="7" class="scale-header"> &larr; 3&nbsp;2&nbsp;1&nbsp;<span class="scale-center">0</span>&nbsp;1&nbsp;2&nbsp;3 &rarr; </th>
+            </tr>
+            <tr>
+                <th class="question" colspan="6"></th>
+                <th>3</th>
+                <th>2</th>
+                <th>1</th>
+                <th>0</th>
+                <th>1</th>
+                <th>2</th>
+                <th>3</th>
+            </tr>
+            <!-- Pregunta 1 -->
+            <tr>
+                <td colspan="6" class="question">Prefiero trabajar en ambientes organizados con todo planeado con anticipación y sin variación de fechas</td>
+                <td><input type="radio" name="pregunta1" value="izq3"></td>
+                <td><input type="radio" name="pregunta1" value="izq2"></td>
+                <td><input type="radio" name="pregunta1" value="izq1"></td>
+                <td><input type="radio" name="pregunta1" value="0"></td>
+                <td><input type="radio" name="pregunta1" value="der1"></td>
+                <td><input type="radio" name="pregunta1" value="der2"></td>
+                <td><input type="radio" name="pregunta1" value="der3"></td>
+            </tr>
+            <!-- Pregunta 1 opuesta -->
+            <tr>
+                <td colspan="6" class="question"></td>
+                <td colspan="7" style="text-align:left;">Puedo trabajar conociendo una fecha límite y saber que en el ínter puede modificarse las prioridades</td>
+            </tr>
+            <!-- Pregunta 2 -->
+            <tr>
+                <td colspan="6" class="question">Soy a fin con compañías con políticas y procesos bien definidos y que rara vez cambian</td>
+                <td><input type="radio" name="pregunta2" value="izq3"></td>
+                <td><input type="radio" name="pregunta2" value="izq2"></td>
+                <td><input type="radio" name="pregunta2" value="izq1"></td>
+                <td><input type="radio" name="pregunta2" value="0"></td>
+                <td><input type="radio" name="pregunta2" value="der1"></td>
+                <td><input type="radio" name="pregunta2" value="der2"></td>
+                <td><input type="radio" name="pregunta2" value="der3"></td>
+            </tr>
+            <!-- Pregunta 2 opuesta -->
+            <tr>
+                <td colspan="6" class="question"></td>
+                <td colspan="7" style="text-align:left;">Soy a fin a compañías con políticas y procesos en constante evolución y persiguen la mejora continua</td>
+            </tr>
+            <!-- Pregunta 3 -->
+            <tr>
+                <td colspan="6" class="question">Prefiero un jefe cercano que me brinde constantemente retroalimentación y guía</td>
+                <td><input type="radio" name="pregunta3" value="izq3"></td>
+                <td><input type="radio" name="pregunta3" value="izq2"></td>
+                <td><input type="radio" name="pregunta3" value="izq1"></td>
+                <td><input type="radio" name="pregunta3" value="0"></td>
+                <td><input type="radio" name="pregunta3" value="der1"></td>
+                <td><input type="radio" name="pregunta3" value="der2"></td>
+                <td><input type="radio" name="pregunta3" value="der3"></td>
+            </tr>
+            <!-- Pregunta 3 opuesta -->
+            <tr>
+                <td colspan="6" class="question"></td>
+                <td colspan="7" style="text-align:left;">Prefiero un jefe que me deje actuar con autonomía</td>
+            </tr>
+            <!-- Pregunta 4 -->
+            <tr>
+                <td colspan="6" class="question">Prefiero trabajar con gente alegre y dinámica que logra metas</td>
+                <td><input type="radio" name="pregunta4" value="izq3"></td>
+                <td><input type="radio" name="pregunta4" value="izq2"></td>
+                <td><input type="radio" name="pregunta4" value="izq1"></td>
+                <td><input type="radio" name="pregunta4" value="0"></td>
+                <td><input type="radio" name="pregunta4" value="der1"></td>
+                <td><input type="radio" name="pregunta4" value="der2"></td>
+                <td><input type="radio" name="pregunta4" value="der3"></td>
+            </tr>
+            <!-- Pregunta 4 opuesta -->
+            <tr>
+                <td colspan="6" class="question"></td>
+                <td colspan="7" style="text-align:left;">Prefiero trabajar con gente seria y enfocada totalmente en el resultado</td>
+            </tr>
+            <!-- Pregunta 5 -->
+            <tr>
+                <td colspan="6" class="question">Me gusta proponer cambios a procesos, identificando áreas de mejora</td>
+                <td><input type="radio" name="pregunta5" value="izq3"></td>
+                <td><input type="radio" name="pregunta5" value="izq2"></td>
+                <td><input type="radio" name="pregunta5" value="izq1"></td>
+                <td><input type="radio" name="pregunta5" value="0"></td>
+                <td><input type="radio" name="pregunta5" value="der1"></td>
+                <td><input type="radio" name="pregunta5" value="der2"></td>
+                <td><input type="radio" name="pregunta5" value="der3"></td>
+            </tr>
+            <!-- Pregunta 5 opuesta -->
+            <tr>
+                <td colspan="6" class="question"></td>
+                <td colspan="7" style="text-align:left;">Me gustan procesos estables, bien definidos y sin excepciones</td>
+            </tr>
+        </table>
+        <br>
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
